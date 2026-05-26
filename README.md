@@ -1,4 +1,4 @@
-# 🍰 Slatki Kutak — Full-Stack Online Poslastičarnica
+#  Slatki Kutak — Full-Stack Online Poslastičarnica
 
 **Student:** Milica Milić 5924
 **Univerzitet:** Metropolitan | **Predmet:** IT355 — Web sistemi 2
@@ -6,7 +6,7 @@
 
 ---
 
-## 📝 O Projektu
+##  O Projektu
 
 "Slatki Kutak" je kompletna **full-stack** web aplikacija za online prodaju i upravljanje
 poslastičarnicom. Projekat je razvijen kao nadogradnja rada iz prethodnog predmeta — korisnički
@@ -24,7 +24,7 @@ jediničnim i integracionim testovima.
 
 ---
 
-## 🏛 Arhitektura
+##  Arhitektura
 
 ```
 ┌─────────────────────┐         REST / JSON + JWT          ┌──────────────────────────┐
@@ -44,7 +44,7 @@ razdvajanje internog modela od API ugovora.
 
 ---
 
-## 🚀 Ključne Funkcionalnosti
+##  Ključne Funkcionalnosti
 
 ### 1. JWT Autentifikacija i Autorizacija
 - `/api/auth/login` vraća potpisani **JWT token** koji se šalje u `Authorization: Bearer` headeru.
@@ -72,7 +72,7 @@ Globalni sistem za obaveštenja, potvrde brisanja i unos količine pri naručiva
 
 ---
 
-## 📡 Pregled REST API-ja
+##  Pregled REST API-ja
 
 | Metoda | Putanja | Pristup | Opis |
 |---|---|---|---|
@@ -88,7 +88,7 @@ Globalni sistem za obaveštenja, potvrde brisanja i unos količine pri naručiva
 
 ---
 
-## 🧪 Testiranje
+##  Testiranje
 
 ### Backend (12 testova)
 - **Jedinični (JUnit + Mockito):** `AuthServiceTest`, `OrderServiceTest` — testiranje servisnog
@@ -110,7 +110,7 @@ npx vitest run
 
 ---
 
-## 🛠 Tehnologije
+##  Tehnologije
 
 **Backend**
 - Java 21, Spring Boot 3.5
@@ -128,7 +128,7 @@ npx vitest run
 
 ---
 
-## 📦 Pokretanje
+##  Pokretanje
 
 Potrebna su **dva terminala**.
 
@@ -150,7 +150,7 @@ npm run dev
 ```
 Aplikacija je dostupna na **http://localhost:5173**.
 
-### 🔑 Demo nalozi
+###  Demo nalozi
 
 | Korisničko ime | Lozinka | Uloga |
 |---|---|---|
@@ -159,7 +159,7 @@ Aplikacija je dostupna na **http://localhost:5173**.
 
 ---
 
-## 📂 Struktura projekta
+##  Struktura projekta
 
 ```
 .
